@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade - Média do aluno</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="body">
+        <h2><center>Cálculo de Média da Turma</center></h2>
+        
+        <p id="mensagem" style="text-align: center; font-weight: bold;"></p> 
+
+        <div> 
+            <center>
+                <h3>Digite seu nome completo</h3>
+                <input type="text" id="nome" placeholder="Digite seu nome completo">
+            </center> 
+        </div>
+        
+        <br>
+        
+        <div style="text-align: center;">
+            Nota 1: <input type="number" class="nota" min="0" max="10" step="0.1"><br><br>
+            Nota 2: <input type="number" class="nota" min="0" max="10" step="0.1"><br><br>
+        </div>
+
+        <center>
+            <button onclick="calcularMedia()" class="botoes">Calcular e Cadastrar</button>
+            
+            <button onclick="listarNota10()" class="botoes">Listar Alunos Nota 10</button>
+        </center>
+
+        <hr>
+
+        <div id="resultado">
+            <h3 id="textoMedia">Média: -</h3>
+            <h2 id="statusTurma"></h2>
+        </div>
+
+        <div id="areaNota10" style="margin-top: 20px;">
+            <h3>💯 Destaques (Nota 10):</h3>
+            <ul id="listaAlunos10">
+                </ul>
+        </div>
+    </div>
+</body>
+</html>

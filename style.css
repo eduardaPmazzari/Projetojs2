@@ -1,0 +1,18 @@
+.body{
+
+     background-color: #f1ffb5; 
+    color: #062e05;
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    flex-direction:column;
+    align-items: space between;
+    padding: 50px 20px;
+    margin: 0;
+outline: ridge;
+    border-color: #b3ff00;
+}
+
+.botoes{
+  outline: ridge;
+    border-color: #e0ff2f;
+}  
